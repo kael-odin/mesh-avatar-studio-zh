@@ -11,3 +11,5 @@ projects/
 work/
 native/target/
 samples/**/review/
+*.bat
+start.bat
